@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+requests
+pydantic
+firebase-admin
+openai
+stripe
+facebook-business
+google-ads
+httpx
+gunicorn
+python-multipart
